@@ -4,6 +4,11 @@ Here's a list of useful ressources 👍
 
 [Frontend checklist ](https://github.com/thedaviddias/Front-End-Checklist)
 
+**Heroku setup**
+:white_check_mark: Automatic deploys from  master are enabled
+
+Every push to master will deploy a new version of this app. Deploys happen automatically: be sure that this branch in GitHub is always in a deployable state and any tests have passed before you push.
+
 
 **Gems documentation**
 
