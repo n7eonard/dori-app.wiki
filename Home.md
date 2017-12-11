@@ -28,5 +28,6 @@ Every push to master will deploy a new version of this app. Deploys happen autom
 2. rails s -b 0.0.0.0
 3. Settings > Network > Advanced > TCP/IP
 4. Have a look to your IPv4 address (something like 10.0.0.206)
-5. Open your mobile browser (Safari or Chrome) and type your IPv4 address on the url bar + :3000 after the IP
-6. Enjoy the ride !
+5. Open your mobile browser (Safari or Chrome)
+6. In the url bar type IPv4 address and add :3000 at the end
+7. Enjoy the ride !
