@@ -21,6 +21,7 @@ Every push to master will deploy a new version of this app. Deploys happen autom
 * [Typed.js](https://github.com/mattboldt/typed.js)
 * [SimpleForm](https://github.com/plataformatec/simple_form) 
 * [Capybara (testing)](https://github.com/teamcapybara/capybara)
+* [sweetalert.js](https://sweetalert.js.org/)
 
 ## **Mobile first, fine but how should I use my device when working on local ?**
 
